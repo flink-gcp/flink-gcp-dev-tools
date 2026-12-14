@@ -31,4 +31,5 @@ The restored independent-review skill retains the recorded unavailable-reviewer 
 The maintainer merges; clean up only the verified target when requested.
 
 Write all tracked text and GitHub content in English.
+A commit an agent wrote or helped write names the model and its version in a `Co-Authored-By`, `Generated-by`, or `Assisted-by` trailer, never a bare `AI` or a tool name.
 Keep task-specific automation in temporary directories and never commit private memory or machine-specific configuration.

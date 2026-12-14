@@ -29,6 +29,25 @@ Add a shared tool to the `scripts` list in `install-dev-tools` together with its
 Run `just docs-chroma` to regenerate the two syntax palettes when deliberately changing their Hugo-generated output.
 Use `just pin-actions` when adding or changing a GitHub Actions reference.
 
+## AI-assisted contributions
+
+Using an AI model is optional, and a commit written without one needs no marker.
+A commit that a model wrote or helped write names that model and its version in a trailer, and any of three common forms is accepted:
+
+```text
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Generated-by: Claude Opus 5.5
+Assisted-by: GPT-5.4
+```
+
+`Co-Authored-By` lists the model as a co-author on GitHub; a contributor who does not want that writes `Generated-by` or `Assisted-by` instead.
+A bare `AI` or a tool name alone does not say which model produced the change, so it does not count as disclosure.
+Squashing a branch rewrites its commit message, so copy these trailers into the squashed commit's message.
+
+Maintainers may close without review a pull request that, in their judgement, appears to be AI-generated and carries no such trailer.
+No check enforces the trailer; review is where an undisclosed contribution shows.
+Disclosure does not oblige a maintainer's review either: a pull request whose author cannot explain the change or answer review comments in their own words may be closed too.
+
 ## Cut a release
 
 Tag a commit on `main` when its changes should reach the consumers; commits that are not worth an update PR wait for the next tag.
