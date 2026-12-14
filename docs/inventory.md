@@ -75,11 +75,11 @@ The approval step in the original flow diagrams does not request authorization a
 | Skill | Original section retained | Adaptation within that section |
 | --- | --- | --- |
 | `push-pr-branch` | What goes wrong | Procedure and conditions retained; source links and the shared inline-record convention apply where referenced. |
-| `push-pr-branch` | The procedure | Procedure and conditions retained; source links and the shared inline-record convention apply where referenced. |
+| `push-pr-branch` | The procedure | Procedure and conditions retained; source links and the shared inline-record convention apply where referenced. Added after the restoration: step 4 also copies the squashed commits' authorship and disclosure trailers into the message file. |
 | `push-pr-branch` | The gate, before every push | Procedure and conditions retained; source links and the shared inline-record convention apply where referenced. |
 | `push-pr-branch` | Conflict-only refresh fast path | Full verification and uncovered compatibility-version checks use the consumer commands; the original `just verify-flink 1.20.4` example, every proof condition and comparison remain. |
 | `push-pr-branch` | The fourth check, once the pull request exists | Issue templates and the GraphQL query use the current owner/repository; original connector incidents remain attributed examples. |
-| `push-pr-branch` | Recovery, when the gate fails | Procedure and conditions retained; source links and the shared inline-record convention apply where referenced. |
+| `push-pr-branch` | Recovery, when the gate fails | Procedure and conditions retained; source links and the shared inline-record convention apply where referenced. Added after the restoration: the rebuilt commit's message file also carries the backup branch's trailers, selected as in step 4. |
 | `push-pr-branch` | Why this is a skill and not a checker | Procedure and conditions retained; source links and the shared inline-record convention apply where referenced. |
 | `self-review` | What to review | Procedure and conditions retained; source links and the shared inline-record convention apply where referenced. |
 | `self-review` | The three lenses, kept apart | Procedure and conditions retained; source links and the shared inline-record convention apply where referenced. |
